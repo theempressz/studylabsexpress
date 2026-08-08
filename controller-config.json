@@ -1,0 +1,1124 @@
+{
+  "targetUrl": "https://yap.chat/text",
+  "allowedHosts": [
+    "127.0.0.1",
+    "localhost",
+    "orteil.dashnet.org",
+    "omegleweb.io",
+    "yap.chat"
+  ],
+  "sessionCount": 5,
+  "iterations": 1000,
+  "headless": false,
+  "manualSetup": true,
+  "manualOnly": false,
+  "keepOpenAfterRun": true,
+  "useSessionPlans": true,
+  "staggerMs": 150,
+  "stepTimeoutMs": 10000,
+  "refreshEvery": 0,
+  "refreshWaitMs": 1000,
+  "setupSteps": [],
+  "steps": [
+    {
+      "type": "clickPoint",
+      "selector": "",
+      "value": "",
+      "key": "Enter",
+      "ms": 250,
+      "x": 528,
+      "y": 713,
+      "state": "visible",
+      "button": "left"
+    },
+    {
+      "type": "wait",
+      "selector": "",
+      "value": "",
+      "key": "Enter",
+      "ms": 1000,
+      "x": 0,
+      "y": 0,
+      "state": "visible",
+      "button": "left"
+    },
+    {
+      "type": "clickPoint",
+      "selector": "",
+      "value": "",
+      "key": "Enter",
+      "ms": 250,
+      "x": 931,
+      "y": 721,
+      "state": "visible",
+      "button": "left"
+    },
+    {
+      "type": "wait",
+      "selector": "",
+      "value": "",
+      "key": "Enter",
+      "ms": 500,
+      "x": 0,
+      "y": 0,
+      "state": "visible",
+      "button": "left"
+    },
+    {
+      "type": "fill",
+      "selector": "",
+      "value": "Hii Girl 1 5 T e l g rm @Munchkn",
+      "key": "Enter",
+      "ms": 250,
+      "x": 0,
+      "y": 0,
+      "state": "visible",
+      "button": "left"
+    },
+    {
+      "type": "wait",
+      "selector": "",
+      "value": "",
+      "key": "Enter",
+      "ms": 1000,
+      "x": 0,
+      "y": 0,
+      "state": "visible",
+      "button": "left"
+    },
+    {
+      "type": "clickPoint",
+      "selector": "",
+      "value": "",
+      "key": "Enter",
+      "ms": 250,
+      "x": 1128,
+      "y": 721,
+      "state": "visible",
+      "button": "left"
+    },
+    {
+      "type": "wait",
+      "selector": "",
+      "value": "",
+      "key": "Enter",
+      "ms": 500,
+      "x": 0,
+      "y": 0,
+      "state": "visible",
+      "button": "left"
+    }
+  ],
+  "sessionPlans": [
+    {
+      "name": "Browser 1",
+      "targetUrl": "https://yap.chat/text",
+      "workflowId": "3d22473c-9592-4202-8b0d-fab767fdbe95",
+      "workflowName": "de2",
+      "iterations": 1000,
+      "stepTimeoutMs": 10000,
+      "refreshEvery": 0,
+      "refreshWaitMs": 1000,
+      "setupSteps": [],
+      "steps": [
+        {
+          "type": "clickPoint",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 250,
+          "x": 528,
+          "y": 713,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 1000,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "clickPoint",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 250,
+          "x": 931,
+          "y": 721,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 500,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "fill",
+          "selector": "",
+          "value": "Hii Girl 1 5 T e l g rm @Munchkn",
+          "key": "Enter",
+          "ms": 250,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 1000,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "clickPoint",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 250,
+          "x": 1128,
+          "y": 721,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 500,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        }
+      ]
+    },
+    {
+      "name": "Browser 10",
+      "targetUrl": "https://yap.chat/text",
+      "workflowId": "febbea67-aeeb-4277-8f95-371f8ba14053",
+      "workflowName": "de2",
+      "iterations": 1000,
+      "stepTimeoutMs": 10000,
+      "refreshEvery": 0,
+      "refreshWaitMs": 1000,
+      "setupSteps": [],
+      "steps": [
+        {
+          "type": "clickPoint",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 250,
+          "x": 528,
+          "y": 713,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 1000,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "clickPoint",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 250,
+          "x": 931,
+          "y": 721,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 500,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "fill",
+          "selector": "",
+          "value": "Hii Girl 1 5 T e l g rm @Munchkn",
+          "key": "Enter",
+          "ms": 250,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 1000,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "clickPoint",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 250,
+          "x": 1128,
+          "y": 721,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 500,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        }
+      ]
+    },
+    {
+      "name": "Browser 3",
+      "targetUrl": "https://yap.chat/text",
+      "workflowId": "3d22473c-9592-4202-8b0d-fab767fdbe95",
+      "workflowName": "de2",
+      "iterations": 1000,
+      "stepTimeoutMs": 10000,
+      "refreshEvery": 0,
+      "refreshWaitMs": 1000,
+      "setupSteps": [],
+      "steps": [
+        {
+          "type": "clickPoint",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 250,
+          "x": 528,
+          "y": 713,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 1000,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "clickPoint",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 250,
+          "x": 931,
+          "y": 721,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 500,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "fill",
+          "selector": "",
+          "value": "Hii Girl 1 5 T e l g rm @Munchkn",
+          "key": "Enter",
+          "ms": 250,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 1000,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "clickPoint",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 250,
+          "x": 1128,
+          "y": 721,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 500,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        }
+      ]
+    },
+    {
+      "name": "Browser 4",
+      "targetUrl": "https://yap.chat/text",
+      "workflowId": "febbea67-aeeb-4277-8f95-371f8ba14053",
+      "workflowName": "de2",
+      "iterations": 1000,
+      "stepTimeoutMs": 10000,
+      "refreshEvery": 0,
+      "refreshWaitMs": 1000,
+      "setupSteps": [],
+      "steps": [
+        {
+          "type": "clickPoint",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 250,
+          "x": 528,
+          "y": 713,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 1000,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "clickPoint",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 250,
+          "x": 931,
+          "y": 721,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 500,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "fill",
+          "selector": "",
+          "value": "Hii Girl 1 5 T e l g rm @Munchkn",
+          "key": "Enter",
+          "ms": 250,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 1000,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "clickPoint",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 250,
+          "x": 1128,
+          "y": 721,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 500,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        }
+      ]
+    },
+    {
+      "name": "Browser 5",
+      "targetUrl": "https://yap.chat/text",
+      "workflowId": "febbea67-aeeb-4277-8f95-371f8ba14053",
+      "workflowName": "de2",
+      "iterations": 1000,
+      "stepTimeoutMs": 10000,
+      "refreshEvery": 0,
+      "refreshWaitMs": 1000,
+      "setupSteps": [],
+      "steps": [
+        {
+          "type": "clickPoint",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 250,
+          "x": 528,
+          "y": 713,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 1000,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "clickPoint",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 250,
+          "x": 931,
+          "y": 721,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 500,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "fill",
+          "selector": "",
+          "value": "Hii Girl 1 5 T e l g rm @Munchkn",
+          "key": "Enter",
+          "ms": 250,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 1000,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "clickPoint",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 250,
+          "x": 1128,
+          "y": 721,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 500,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        }
+      ]
+    },
+    {
+      "name": "Browser 6",
+      "targetUrl": "https://yap.chat/text",
+      "workflowId": "febbea67-aeeb-4277-8f95-371f8ba14053",
+      "workflowName": "de2",
+      "iterations": 1000,
+      "stepTimeoutMs": 10000,
+      "refreshEvery": 0,
+      "refreshWaitMs": 1000,
+      "setupSteps": [],
+      "steps": [
+        {
+          "type": "clickPoint",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 250,
+          "x": 528,
+          "y": 713,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 1000,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "clickPoint",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 250,
+          "x": 931,
+          "y": 721,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 500,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "fill",
+          "selector": "",
+          "value": "Hii Girl 1 5 T e l g rm @Munchkn",
+          "key": "Enter",
+          "ms": 250,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 1000,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "clickPoint",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 250,
+          "x": 1128,
+          "y": 721,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 500,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        }
+      ]
+    },
+    {
+      "name": "Browser 7",
+      "targetUrl": "https://yap.chat/text",
+      "workflowId": "febbea67-aeeb-4277-8f95-371f8ba14053",
+      "workflowName": "de2",
+      "iterations": 1000,
+      "stepTimeoutMs": 10000,
+      "refreshEvery": 0,
+      "refreshWaitMs": 1000,
+      "setupSteps": [],
+      "steps": [
+        {
+          "type": "clickPoint",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 250,
+          "x": 528,
+          "y": 713,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 1000,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "clickPoint",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 250,
+          "x": 931,
+          "y": 721,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 500,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "fill",
+          "selector": "",
+          "value": "Hii Girl 1 5 T e l g rm @Munchkn",
+          "key": "Enter",
+          "ms": 250,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 1000,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "clickPoint",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 250,
+          "x": 1128,
+          "y": 721,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 500,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        }
+      ]
+    },
+    {
+      "name": "Browser 8",
+      "targetUrl": "https://yap.chat/text",
+      "workflowId": "febbea67-aeeb-4277-8f95-371f8ba14053",
+      "workflowName": "de2",
+      "iterations": 1000,
+      "stepTimeoutMs": 10000,
+      "refreshEvery": 0,
+      "refreshWaitMs": 1000,
+      "setupSteps": [],
+      "steps": [
+        {
+          "type": "clickPoint",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 250,
+          "x": 528,
+          "y": 713,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 1000,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "clickPoint",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 250,
+          "x": 931,
+          "y": 721,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 500,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "fill",
+          "selector": "",
+          "value": "Hii Girl 1 5 T e l g rm @Munchkn",
+          "key": "Enter",
+          "ms": 250,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 1000,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "clickPoint",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 250,
+          "x": 1128,
+          "y": 721,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 500,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        }
+      ]
+    },
+    {
+      "name": "Browser 9",
+      "targetUrl": "https://yap.chat/text",
+      "workflowId": "febbea67-aeeb-4277-8f95-371f8ba14053",
+      "workflowName": "de2",
+      "iterations": 1000,
+      "stepTimeoutMs": 10000,
+      "refreshEvery": 0,
+      "refreshWaitMs": 1000,
+      "setupSteps": [],
+      "steps": [
+        {
+          "type": "clickPoint",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 250,
+          "x": 528,
+          "y": 713,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 1000,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "clickPoint",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 250,
+          "x": 931,
+          "y": 721,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 500,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "fill",
+          "selector": "",
+          "value": "Hii Girl 1 5 T e l g rm @Munchkn",
+          "key": "Enter",
+          "ms": 250,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 1000,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "clickPoint",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 250,
+          "x": 1128,
+          "y": 721,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 500,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        }
+      ]
+    },
+    {
+      "name": "Browser 10",
+      "targetUrl": "https://yap.chat/text",
+      "workflowId": "3d22473c-9592-4202-8b0d-fab767fdbe95",
+      "workflowName": "de2",
+      "iterations": 1000,
+      "stepTimeoutMs": 10000,
+      "refreshEvery": 0,
+      "refreshWaitMs": 1000,
+      "setupSteps": [],
+      "steps": [
+        {
+          "type": "clickPoint",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 250,
+          "x": 528,
+          "y": 713,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 1000,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "clickPoint",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 250,
+          "x": 931,
+          "y": 721,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 500,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "fill",
+          "selector": "",
+          "value": "Hii Girl 1 5 T e l g rm @Munchkn",
+          "key": "Enter",
+          "ms": 250,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 1000,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "clickPoint",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 250,
+          "x": 1128,
+          "y": 721,
+          "state": "visible",
+          "button": "left"
+        },
+        {
+          "type": "wait",
+          "selector": "",
+          "value": "",
+          "key": "Enter",
+          "ms": 500,
+          "x": 0,
+          "y": 0,
+          "state": "visible",
+          "button": "left"
+        }
+      ]
+    }
+  ]
+}

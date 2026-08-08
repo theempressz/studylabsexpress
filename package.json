@@ -1,0 +1,15 @@
+{
+  "name": "multi-session-test-controller",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local Playwright dashboard for authorized multi-session browser testing.",
+  "scripts": {
+    "start": "node server.mjs --open",
+    "serve": "node server.mjs",
+    "test": "node smoke-test.mjs"
+  },
+  "dependencies": {
+    "playwright": "latest"
+  }
+}
